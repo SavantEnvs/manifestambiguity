@@ -1,0 +1,8 @@
+project: savantenvs/manifestambiguity
+target: fuzz_axml
+cmds:
+  - cmd: /mayhem/fuzz_axml
+    libfuzzer: true
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_axml/testsuite
